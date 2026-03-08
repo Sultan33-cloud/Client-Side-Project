@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>African Tech Fest 2024 | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">AFRICAN<span>TECH</span></a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="speakers.html">Speakers</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="videos/tech-background.mp4" type="video/mp4">
+                <!-- Fallback for browsers that don't support video -->
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="glow-text">African Tech Fest 2024</h1>
+            <p>Innovation | Technology | Future</p>
+            <div class="hero-buttons">
+                <a href="#intro" class="btn btn-primary">Explore</a>
+                <a href="contact.html" class="btn btn-secondary">Register Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section with Audio -->
+    <section id="intro" class="section">
+        <div class="container">
+            <h2 class="section-title">Welcome to the Future</h2>
+            
+            <!-- Audio Player -->
+            <div class="audio-container glass-effect">
+                <h3><i class="fas fa-headphones"></i> Listen to Our Theme Music</h3>
+                <audio controls class="custom-audio">
+                    <source src="audio/intro-music.mp3" type="audio/mpeg">
+                    <source src="audio/intro-music.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <!-- Introduction Text with Glowing Effect -->
+            <div class="intro-text glow-box">
+                <p>Welcome to the biggest tech conference in Africa! Join us for three days of innovation, networking, and groundbreaking ideas. Experience the future of technology with industry leaders, hands-on workshops, and inspiring keynotes.</p>
+            </div>
+
+            <!-- Stats Cards with Shadow Effects -->
+            <div class="stats-grid">
+                <div class="stat-card card-hover">
+                    <i class="fas fa-users"></i>
+                    <h3>5000+</h3>
+                    <p>Attendees</p>
+                </div>
+                <div class="stat-card card-hover">
+                    <i class="fas fa-microphone"></i>
+                    <h3>100+</h3>
+                    <p>Speakers</p>
+                </div>
+                <div class="stat-card card-hover">
+                    <i class="fas fa-calendar"></i>
+                    <h3>3 Days</h3>
+                    <p>Of Innovation</p>
+                </div>
+                <div class="stat-card card-hover">
+                    <i class="fas fa-globe"></i>
+                    <h3>30+</h3>
+                    <p>Countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video Section -->
+    <section class="section video-section">
+        <div class="container">
+            <h2 class="section-title">Featured Talk</h2>
+            <div class="video-container glass-effect">
+                <video controls poster="images/video-thumbnail.jpg">
+                    <source src="videos/tech-talk.mp4" type="video/mp4">
+                    <source src="videos/tech-talk.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <p class="video-caption glow-text">"The Future of AI in Africa" - Dr. Sarah Okonjo</p>
+        </div>
+    </section>
+
+    <!-- Partners Table -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Partners</h2>
+            <div class="table-container glass-effect">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Industry</th>
+                            <th>Country</th>
+                            <th>Partnership Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tech Africa</td>
+                            <td>Software Development</td>
+                            <td>Kenya</td>
+                            <td><span class="badge gold">Platinum</span></td>
+                        </tr>
+                        <tr>
+                            <td>Innovate Solutions</td>
+                            <td>AI & Machine Learning</td>
+                            <td>Nigeria</td>
+                            <td><span class="badge silver">Gold</span></td>
+                        </tr>
+                        <tr>
+                            <td>Digital Frontiers</td>
+                            <td>Digital Marketing</td>
+                            <td>South Africa</td>
+                            <td><span class="badge bronze">Silver</span></td>
+                        </tr>
+                        <tr>
+                            <td>Code Academy</td>
+                            <td>Education</td>
+                            <td>Ghana</td>
+                            <td><span class="badge">Bronze</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>African Tech Fest</h3>
+                    <p>Join us in shaping the future of technology in Africa.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="speakers.html">Speakers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com"><i class="fab fa-twitter"></i></a>
+                        <a href="https://ke.linkedin.com"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 African Tech Fest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

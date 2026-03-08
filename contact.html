@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | African Tech Fest 2024</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">AFRICAN<span>TECH</span></a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="speakers.html">Speakers</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header with Background Image -->
+    <section class="page-header" style="background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.6)), url('images/contact-header.jpg');">
+        <div class="container">
+            <h1 class="glow-text">Get In Touch</h1>
+            <p>We'd love to hear from you. Reach out with any questions or inquiries</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card glass-effect card-hover">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>Kenyatta International Convention Centre</p>
+                    <p>Nairobi, Kenya</p>
+                    <p>P.O. Box 12345-00100</p>
+                </div>
+                <div class="contact-info-card glass-effect card-hover">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <p>+254 114344926</p>
+                    <p>+254 114732672</p>
+                    <p>Mon - Fri, 8:00 - 18:00</p>
+                </div>
+                <div class="contact-info-card glass-effect card-hover">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>info@africantechfest.com</p>
+                    <p>support@africantechfest.com</p>
+                    <p>partners@africantechfest.com</p>
+                </div>
+                <div class="contact-info-card glass-effect card-hover">
+                    <i class="fas fa-clock"></i>
+                    <h3>Office Hours</h3>
+                    <p>Monday - Friday: 8am - 6pm</p>
+                    <p>Saturday: 9am - 2pm</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Map Section -->
+    <section class="section contact-main">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-form glass-effect">
+                    <h2><i class="fas fa-paper-plane"></i> Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" placeholder="john.doe@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+254 700 000 000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="sponsorship">Sponsorship Opportunities</option>
+                                <option value="speaking">Speaking Engagement</option>
+                                <option value="registration">Registration Support</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="media">Media/Press</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" checked>
+                            <label for="newsletter">Subscribe to our newsletter for updates</label>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </div>
+
+                        <div class="form-note">
+                            <i class="fas fa-lock"></i> Your information is secure and will not be shared
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Information Sidebar -->
+                <div class="contact-sidebar">
+                    <!-- Social Media Links -->
+                    <div class="social-sidebar glass-effect">
+                        <h3>Connect With Us</h3>
+                        <div class="social-links-vertical">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                                <span>YouTube</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Audio Message -->
+                    <div class="audio-sidebar glass-effect">
+                        <h3><i class="fas fa-headphones"></i> Voice Message</h3>
+                        <p>Listen to a welcome message from our team</p>
+                        <audio controls>
+                            <source src="audio/welcome-message.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+
+                    <!-- Quick Contact -->
+                    <div class="quick-contact glass-effect">
+                        <h3><i class="fas fa-bolt"></i> Quick Contact</h3>
+                        <div class="quick-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Emergency Line</h4>
+                                <p>+254 114344926</p>
+                            </div>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+254 114344926</p>
+                            </div>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>24/7 Support</h4>
+                                <p>Available online</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <h2 class="section-title">Find Us Here</h2>
+            <div class="map-container glass-effect">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.808304782775!2d36.821234!3d-1.286389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d2b7f1d7b1%3A0x3c3b9c0b7c1c5b0!2sKenyatta%20International%20Convention%20Centre!5e0!3m2!1sen!2ske!4v1620000000000!5m2!1sen!2ske" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section with Audio -->
+    <section class="section faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <!-- FAQ Item 1 with Audio -->
+                <div class="faq-item glass-effect">
+                    <div class="faq-question">
+                        <h3>How do I register for the event?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can register through our website by clicking the "Register" button on the homepage. Early bird registration ends on May 15th, 2024.</p>
+                        <div class="faq-audio">
+                            <audio controls>
+                                <source src="audio/faq-registration.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 with Audio -->
+                <div class="faq-item glass-effect">
+                    <div class="faq-question">
+                        <h3>What are the ticket prices?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>General Admission: $299, VIP: $599, Student: $149 (with valid ID). Group discounts available for 5+ people.</p>
+                        <div class="faq-audio">
+                            <audio controls>
+                                <source src="audio/faq-pricing.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 with Audio -->
+                <div class="faq-item glass-effect">
+                    <div class="faq-question">
+                        <h3>Is there parking available?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, there is secure parking available at KICC with a capacity of 500 vehicles. Valet parking is available for VIP ticket holders.</p>
+                        <div class="faq-audio">
+                            <audio controls>
+                                <source src="audio/faq-parking.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 with Audio -->
+                <div class="faq-item glass-effect">
+                    <div class="faq-question">
+                        <h3>Will there be live streaming?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all keynote sessions will be live-streamed. Virtual attendance passes are available for $99.</p>
+                        <div class="faq-audio">
+                            <audio controls>
+                                <source src="audio/faq-streaming.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 with Audio -->
+                <div class="faq-item glass-effect">
+                    <div class="faq-question">
+                        <h3>Are there accommodation options?</h3>
+                        <span class="faq-toggle"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We have partnered with several hotels near KICC offering special rates for attendees. Check our accommodation page for details.</p>
+                        <div class="faq-audio">
+                            <audio controls>
+                                <source src="audio/faq-hotels.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Stats Table -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Statistics</h2>
+            <div class="table-container glass-effect">
+                <table class="styled-table contact-stats-table">
+                    <thead>
+                        <tr>
+                            <th>Department</th>
+                            <th>Response Time</th>
+                            <th>Monthly Inquiries</th>
+                            <th>Satisfaction Rate</th>
+                            <th>Contact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>General Support</td>
+                            <td><span class="badge success"><i class="fas fa-clock"></i> 2 hours</span></td>
+                            <td>1,234</td>
+                            <td>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 95%">95%</div>
+                                </div>
+                            </td>
+                            <td><a href="mailto:support@africantechfest.com">Email</a></td>
+                        </tr>
+                        <tr>
+                            <td>Sales & Registration</td>
+                            <td><span class="badge success"><i class="fas fa-clock"></i> 1 hour</span></td>
+                            <td>2,567</td>
+                            <td>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 98%">98%</div>
+                                </div>
+                            </td>
+                            <td><a href="mailto:sales@africantechfest.com">Email</a></td>
+                        </tr>
+                        <tr>
+                            <td>Technical Support</td>
+                            <td><span class="badge warning"><i class="fas fa-clock"></i> 4 hours</span></td>
+                            <td>876</td>
+                            <td>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 88%">88%</div>
+                                </div>
+                            </td>
+                            <td><a href="mailto:tech@africantechfest.com">Email</a></td>
+                        </tr>
+                        <tr>
+                            <td>Partnerships</td>
+                            <td><span class="badge success"><i class="fas fa-clock"></i> 24 hours</span></td>
+                            <td>345</td>
+                            <td>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 92%">92%</div>
+                                </div>
+                            </td>
+                            <td><a href="mailto:partners@africantechfest.com">Email</a></td>
+                        </tr>
+                        <tr>
+                            <td>Media/Press</td>
+                            <td><span class="badge success"><i class="fas fa-clock"></i> 12 hours</span></td>
+                            <td>234</td>
+                            <td>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 90%">90%</div>
+                                </div>
+                            </td>
+                            <td><a href="mailto:media@africantechfest.com">Email</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content glass-effect">
+                <h2><i class="fas fa-envelope-open-text"></i> Subscribe to Our Newsletter</h2>
+                <p>Get the latest updates about speakers, workshops, and special offers</p>
+                <form class="newsletter-form">
+                    <div class="form-group newsletter-group">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="privacy" checked>
+                        <label for="privacy">I agree to the privacy policy and terms of service</label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>African Tech Fest</h3>
+                    <p>Join us in shaping the future of technology in Africa.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="speakers.html">Speakers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com"><i class="fab fa-twitter"></i></a>
+                        <a href="https://ke.linkedin.com"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 African Tech Fest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule | African Tech Fest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">AFRICAN<span>TECH</span></a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="speakers.html">Speakers</a></li>
+                    <li><a href="schedule.html" class="active">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="glow-text">Event Schedule</h1>
+            <p>Plan your African Tech Fest experience</p>
+        </div>
+    </section>
+
+    <!-- Schedule Filters -->
+    <section class="section">
+        <div class="container">
+            <div class="schedule-filters glass-effect">
+                <button class="filter-btn active" data-day="day1">Day 1</button>
+                <button class="filter-btn" data-day="day2">Day 2</button>
+                <button class="filter-btn" data-day="day3">Day 3</button>
+            </div>
+
+            <!-- Day 1 Schedule -->
+            <div class="schedule-day active" id="day1">
+                <h2 class="day-title">Day 1 - Innovation Day</h2>
+                
+                <!-- Video Preview for Day 1 -->
+                <div class="schedule-video glass-effect">
+                    <h3>Day 1 Highlight Video</h3>
+                    <video controls poster="images/day1-preview.jpg">
+                        <source src="videos/day1-preview.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Schedule Table -->
+                <div class="table-container glass-effect">
+                    <table class="styled-table schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Session</th>
+                                <th>Speaker</th>
+                                <th>Venue</th>
+                                <th>Track</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>8:00 - 9:00</td>
+                                <td>Registration & Networking</td>
+                                <td>-</td>
+                                <td>Lobby</td>
+                                <td><span class="track-badge">Networking</span></td>
+                            </tr>
+                            <tr>
+                                <td>9:00 - 10:30</td>
+                                <td>Opening Keynote: The Future of Tech in Africa</td>
+                                <td>Dr. Sarah Okonjo</td>
+                                <td>Main Hall</td>
+                                <td><span class="track-badge keynote">Keynote</span></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 - 12:30</td>
+                                <td>AI & Machine Learning Workshop</td>
+                                <td>Michael Kipchoge</td>
+                                <td>Room A</td>
+                                <td><span class="track-badge workshop">Workshop</span></td>
+                            </tr>
+                            <tr>
+                                <td>12:30 - 2:00</td>
+                                <td>Lunch Break</td>
+                                <td>-</td>
+                                <td>Dining Hall</td>
+                                <td><span class="track-badge">Break</span></td>
+                            </tr>
+                            <tr>
+                                <td>2:00 - 3:30</td>
+                                <td>Startup Pitch Competition</td>
+                                <td>Various</td>
+                                <td>Main Hall</td>
+                                <td><span class="track-badge competition">Competition</span></td>
+                            </tr>
+                            <tr>
+                                <td>4:00 - 5:30</td>
+                                <td>Networking Session</td>
+                                <td>-</td>
+                                <td>Exhibition Hall</td>
+                                <td><span class="track-badge">Networking</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Audio Guide -->
+                <div class="audio-container glass-effect">
+                    <h3><i class="fas fa-headphones"></i> Audio Guide for Day 1</h3>
+                    <audio controls>
+                        <source src="audio/day1-guide.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+
+            <!-- Day 2 Schedule -->
+            <div class="schedule-day" id="day2">
+                <h2 class="day-title">Day 2 - Tech for Development</h2>
+                
+                <!-- Video Preview for Day 2 -->
+                <div class="schedule-video glass-effect">
+                    <h3>Day 2 Highlight Video</h3>
+                    <video controls poster="images/day2-preview.jpg">
+                        <source src="videos/day2-preview.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Schedule Table -->
+                <div class="table-container glass-effect">
+                    <table class="styled-table schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Session</th>
+                                <th>Speaker</th>
+                                <th>Venue</th>
+                                <th>Track</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>9:00 - 10:30</td>
+                                <td>Blockchain for Financial Inclusion</td>
+                                <td>Dr. James Mwangi</td>
+                                <td>Main Hall</td>
+                                <td><span class="track-badge keynote">Keynote</span></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 - 12:30</td>
+                                <td>Women in Tech Panel</td>
+                                <td>Linda Achieng</td>
+                                <td>Room B</td>
+                                <td><span class="track-badge panel">Panel</span></td>
+                            </tr>
+                            <tr>
+                                <td>2:00 - 3:30</td>
+                                <td>EdTech Innovation</td>
+                                <td>Various</td>
+                                <td>Room A</td>
+                                <td><span class="track-badge workshop">Workshop</span></td>
+                            </tr>
+                            <tr>
+                                <td>4:00 - 5:30</td>
+                                <td>Investor Meetup</td>
+                                <td>-</td>
+                                <td>VIP Lounge</td>
+                                <td><span class="track-badge">Networking</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Audio Guide -->
+                <div class="audio-container glass-effect">
+                    <h3><i class="fas fa-headphones"></i> Audio Guide for Day 2</h3>
+                    <audio controls>
+                        <source src="audio/day2-guide.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+
+            <!-- Day 3 Schedule -->
+            <div class="schedule-day" id="day3">
+                <h2 class="day-title">Day 3 - Future Forward</h2>
+                
+                <!-- Video Preview for Day 3 -->
+                <div class="schedule-video glass-effect">
+                    <h3>Day 3 Highlight Video</h3>
+                    <video controls poster="images/day3-preview.jpg">
+                        <source src="videos/day3-preview.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Schedule Table -->
+                <div class="table-container glass-effect">
+                    <table class="styled-table schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Session</th>
+                                <th>Speaker</th>
+                                <th>Venue</th>
+                                <th>Track</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>9:00 - 10:30</td>
+                                <td>Closing Keynote: Africa's Digital Future</td>
+                                <td>Various</td>
+                                <td>Main Hall</td>
+                                <td><span class="track-badge keynote">Keynote</span></td>
+                            </tr>
+                            <tr>
+                                <td>11:00 - 12:30</td>
+                                <td>Award Ceremony</td>
+                                <td>-</td>
+                                <td>Main Hall</td>
+                                <td><span class="track-badge">Awards</span></td>
+                            </tr>
+                            <tr>
+                                <td>2:00 - 4:00</td>
+                                <td>Closing Networking & Cocktail</td>
+                                <td>-</td>
+                                <td>Rooftop Garden</td>
+                                <td><span class="track-badge">Networking</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Audio Guide -->
+                <div class="audio-container glass-effect">
+                    <h3><i class="fas fa-headphones"></i> Audio Guide for Day 3</h3>
+                    <audio controls>
+                        <source src="audio/day3-guide.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>African Tech Fest</h3>
+                    <p>Join us in shaping the future of technology in shaping the future of technology in Africa.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="speakers.html">Speakers</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com"><i class="fab fa-twitter"></i></a>
+                        <a href="https://ke.linkedin.com"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 African Tech Fest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
